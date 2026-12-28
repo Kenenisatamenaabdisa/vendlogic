@@ -31,3 +31,10 @@ An interactive vending machine simulation featuring product selection, payment p
 ## License
 
 This project is available for educational and personal use.
+## Project Screenshots
+
+### Vending Machine Simulation
+![Vending Machine](Screenshot%20%28623%29.png)
+
+### Digital Logic Breadboards
+![Breadboard Circuit](Screenshot%20%28622%29.png)
